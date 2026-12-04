@@ -1,26 +1,55 @@
 # زاد | ZAAD
 
-A multilingual Islamic learning and daily-practice platform.
+منصة إسلامية عربية للتعلّم والعبادة اليومية، مع خطة لإدارة نشر المحتوى الموثق على صفحات التواصل الاجتماعي.
 
-## Technology
-- HTML, CSS, JavaScript and TypeScript: responsive web application.
-- C++: portable habit/streak calculation core (WebAssembly-ready).
-- Python: optional FastAPI content service.
-- Go: lightweight health gateway.
-- Rust: content-pack validation CLI.
-- Java: reference/content audit CLI.
-- C#: local progress backup utility.
-- SQL: PostgreSQL schema.
-- Bash: development and validation scripts.
+## تشغيل الموقع
+- افتح `web/index.html` أو انشر مجلد `web` كواجهة ثابتة.
+- في Vercel اجعل Root Directory هو `web` إذا كنت تنشر الموقع كواجهة مستقلة.
+- التطبيق الحالي يحفظ تقدم المستخدم محليًا في المتصفح، ولا يحتاج إلى حساب.
 
-## Run the web app
-Open `web/index.html` in a browser, or serve the repository root with any static web server. The web app stores personal progress locally in the browser; no account is required.
+## أقسام المنصة
+القرآن الكريم، التفسير، الحديث النبوي، الأذكار، الصلاة، بوابة التعلم، المكتبة الإسلامية، أسماء الله الحسنى، العادات النافعة، وأدوات النسخ الاحتياطي.
 
-## Optional services and tools
-See each folder README. The static web app works independently. Quran text is requested from AlQuran Cloud when online; verify religious references against trusted sources before publishing.
+## النشر الاجتماعي المجدول
+يوجد مسار GitHub Actions في `.github/workflows/daily-social-publish.yml` ويعمل يوميًا وفق توقيت القاهرة (08:00 صباحًا تقريبًا)، كما يمكن تشغيله يدويًا من تبويب Actions.
 
-## Principles
-- No shame-based language in habit support.
-- Progress is private and stored locally by default.
-- Quran and hadith references must be explicit; never fabricate sources.
-- Accessibility, responsive layout, Arabic RTL and English LTR.
+### طريقة اعتماد منشور
+1. افتح `content/social-calendar.json`.
+2. راجع النص الديني ومصدره حرفيًا من مرجع موثوق.
+3. غيّر حالة المنشور من `draft` إلى `approved` وحدد تاريخ النشر بصيغة YYYY-MM-DD.
+4. لا تعتمد أي تفسير أو فتوى أو حديث قبل مراجعته علميًا.
+
+لا ينشر النظام إلا المنشورات التي تحمل الحالة `approved` وتاريخها يطابق تاريخ اليوم في القاهرة. يسجل نجاح كل منصة في `content/published.json` حتى لا يعيد نشر المحتوى الذي سبق نشره عليها.
+
+### إعداد أسرار GitHub
+من Settings → Secrets and variables → Actions أضف الأسرار التي تخص الحسابات التي تريد ربطها:
+
+**Facebook Page**
+- `FB_PAGE_ID`
+- `FB_PAGE_ACCESS_TOKEN`
+
+**Instagram Professional**
+- `IG_USER_ID`
+- `META_ACCESS_TOKEN`
+- `SOCIAL_IMAGE_URL` — رابط HTTPS عام لصورة JPG أو PNG؛ يجب أن يكون متاحًا لخوادم Meta دون تسجيل دخول.
+
+**X**
+- `X_API_KEY`
+- `X_API_SECRET`
+- `X_ACCESS_TOKEN`
+- `X_ACCESS_TOKEN_SECRET`
+
+اختياريًا أضف المتغير `META_GRAPH_VERSION` في Variables لتحديد إصدار Meta Graph API المدعوم لحساب التطبيق. يلزم حساب Instagram احترافي مرتبط بصفحة Facebook وصلاحيات Meta المناسبة، كما يتطلب X مشروع مطور وصلاحية كتابة. قد تتطلب المنصات مراجعة التطبيق أو اشتراكًا/صلاحية API مدفوعة.
+
+**تنبيه:** لم يتم ربط أي حساب اجتماعي أو نشر أي منشور تلقائيًا بعد؛ يلزم إدخال الأسرار الصحيحة ومنح الصلاحيات. لا تضع الرموز السرية داخل ملفات المستودع أو كود الواجهة.
+
+## مبادئ المحتوى
+- القرآن يُنقل مع اسم السورة ورقم الآية.
+- الحديث يذكر مصدره ودرجته بعد التحقق.
+- المحتوى الديني لا يُنشأ آليًا ثم يُنشر دون مراجعة بشرية.
+- لا تُعرض الآراء الفقهية المختلف فيها على أنها إجماع.
+- تقدم المستخدم خاص ومحفوظ محليًا افتراضيًا.
+- واجهة عربية RTL ومتجاوبة مع الهاتف والتابلت والكمبيوتر.
+
+## مصادر تقنية ومحتوى
+يستخدم عارض القرآن AlQuran Cloud عند الاتصال بالإنترنت. يجب مراجعة النصوص والمراجع من مصادرها قبل إعادة نشرها.
