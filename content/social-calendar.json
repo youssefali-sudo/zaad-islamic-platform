@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "timezone": "Africa/Cairo",
+  "note": "Only publish entries with status=approved and an exact scheduled_date. Verify all religious text and references before approval.",
+  "posts": [
+    {
+      "id": "2026-12-05-ayah",
+      "scheduled_date": "2026-12-05",
+      "status": "draft",
+      "type": "quran",
+      "text": "﴿ فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ﴾\n\nتذكير بأن العسر لا يدوم، وأن مع الصبر واليقين يأتي الفرج.\n\nسورة الشرح، الآية ٥.",
+      "source": "القرآن الكريم: سورة الشرح، الآية ٥",
+      "image": "brand-card.svg"
+    },
+    {
+      "id": "2026-12-05-hadith",
+      "scheduled_date": "2026-12-05",
+      "status": "draft",
+      "type": "hadith",
+      "text": "قال رسول الله ﷺ: «الدِّينُ النَّصِيحَةُ».\n\nالنصيحة صدقٌ وإخلاصٌ وإرادة الخير للناس.\n\nرواه مسلم (٥٥).",
+      "source": "صحيح مسلم، كتاب الإيمان، حديث ٥٥",
+      "image": "brand-card.svg"
+    },
+    {
+      "id": "2026-12-06-ayah",
+      "scheduled_date": "2026-12-06",
+      "status": "draft",
+      "type": "quran",
+      "text": "﴿ وَقُولُوا لِلنَّاسِ حُسْنًا ﴾\n\nالكلمة الطيبة عبادة، وحسن الخطاب من جميل أخلاق المسلم.\n\nسورة البقرة، الآية ٨٣.",
+      "source": "القرآن الكريم: سورة البقرة، الآية ٨٣",
+      "image": "brand-card.svg"
+    },
+    {
+      "id": "2026-12-06-hadith",
+      "scheduled_date": "2026-12-06",
+      "status": "draft",
+      "type": "hadith",
+      "text": "قال رسول الله ﷺ: «مَن كان يؤمن بالله واليوم الآخر فليقل خيرًا أو ليصمت».\n\nرواه البخاري (٦٠١٨) ومسلم (٤٧).",
+      "source": "صحيح البخاري، حديث ٦٠١٨؛ صحيح مسلم، حديث ٤٧",
+      "image": "brand-card.svg"
+    },
+    {
+      "id": "2026-12-07-ayah",
+      "scheduled_date": "2026-12-07",
+      "status": "draft",
+      "type": "quran",
+      "text": "﴿ إِنَّ اللَّهَ يُحِبُّ الْمُحْسِنِينَ ﴾\n\nالإحسان أن تتقن الخير وتبذله ابتغاء مرضاة الله.\n\nسورة البقرة، الآية ١٩٥.",
+      "source": "القرآن الكريم: سورة البقرة، الآية ١٩٥",
+      "image": "brand-card.svg"
+    },
+    {
+      "id": "2026-12-07-hadith",
+      "scheduled_date": "2026-12-07",
+      "status": "draft",
+      "type": "hadith",
+      "text": "قال رسول الله ﷺ: «لا يؤمن أحدكم حتى يحب لأخيه ما يحب لنفسه».\n\nرواه البخاري (١٣) ومسلم (٤٥).",
+      "source": "صحيح البخاري، حديث ١٣؛ صحيح مسلم، حديث ٤٥",
+      "image": "brand-card.svg"
+    }
+  ]
+}
