@@ -3,7 +3,7 @@ import { getStreak } from './progress.js';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const localDate=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
 const today=localDate();
-const defaults={days:{},counter:0,theme:'dark',lang:'ar',nextPage:1,dhikrCount:0};
+const defaults={days:{},counter:0,theme:'light',lang:'ar',nextPage:1,dhikrCount:0};
 let state;
 try{state={...defaults,...JSON.parse(localStorage.getItem('zaad-state')||'{}')};if(!state.days||typeof state.days!=='object')state.days={};}catch{state={...defaults};}
 let currentPageAyahs=[],currentPageNumber=1,audioQueue=[],audioIndex=0,isPlaying=false,audioFallback=false,dhikrIndex=0;
