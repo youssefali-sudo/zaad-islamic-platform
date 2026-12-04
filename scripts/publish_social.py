@@ -49,7 +49,7 @@ def oauth_header(url):
 
 
 def publish_facebook(text):
-    version = os.getenv("META_GRAPH_VERSION", "v21.0")
+    version = (os.getenv("META_GRAPH_VERSION") or "v21.0")
     request(f"https://graph.facebook.com/{version}/{os.environ['FB_PAGE_ID']}/feed",
             {"message": text, "access_token": os.environ["FB_PAGE_ACCESS_TOKEN"]})
 
