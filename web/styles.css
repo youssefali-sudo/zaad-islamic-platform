@@ -147,3 +147,187 @@ button:active{transform:scale(.985)}
  .metric{border-radius:14px}
  .home-card{border-radius:17px}
 }
+
+
+/* ZAAD — luminous Madinah-inspired identity */
+body.light{
+ color-scheme:light;
+ --bg:#f7f7f3;--panel:#fff;--panel2:#f0f3ed;--line:#e2e5dc;
+ --text:#26352d;--muted:#78847b;--jade:#285c3e;--jade2:#386b49;
+ --copper:#a8894c;--shadow:0 22px 60px #263a2910;
+ background:
+  radial-gradient(ellipse at 50% 0%,#dbe9d8 0%,transparent 36%),
+  linear-gradient(180deg,#fbfcf9,#f4f5f0 70%,#fff);
+ color:var(--text);
+}
+body.light:before{
+ content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.22;
+ background-image:
+  linear-gradient(30deg,transparent 48%,#c7d5c7 49%,#c7d5c7 50%,transparent 51%),
+  linear-gradient(150deg,transparent 48%,#c7d5c7 49%,#c7d5c7 50%,transparent 51%);
+ background-size:42px 42px;
+ mask-image:linear-gradient(180deg,#000,transparent 85%);
+}
+body.light .sidebar{
+ background:#ffffffed;border-left:1px solid #dfe6dc;
+ box-shadow:-12px 0 35px #304a3210;
+}
+body.light .brand-symbol{
+ background:linear-gradient(145deg,#214c35,#39734b);
+ color:#f4e6b9;border:1px solid #c2a765;
+ box-shadow:0 7px 20px #244b3225;
+}
+body.light .brand b{color:#263b2d}
+body.light .brand small{color:#718274}
+body.light .side-label{color:#829084}
+body.light .nav-link{color:#657469}
+body.light .nav-link i{color:#729078}
+body.light .nav-link:hover{background:#f1f5ef;color:#294632}
+body.light .nav-link.active{
+ background:linear-gradient(100deg,#e6f0e4,#f3f5eb);
+ border-color:#cbd9c6;color:#285638;
+ box-shadow:inset -3px 0 #3d7950;
+}
+body.light .nav-link.active i{color:#3e7951}
+body.light .side-note{
+ background:linear-gradient(140deg,#f0f5eb,#e8efe5);
+ border-color:#d5dfcc;
+}
+body.light .side-note p{color:#405c45}
+body.light .side-note small,body.light .privacy-note{color:#7e8b7e}
+body.light .topbar{
+ background:#ffffffdf;border-bottom:1px solid #e3e8df;
+ box-shadow:0 5px 24px #31463208;
+}
+body.light .topbar-title strong{color:#46594a}
+body.light .status-dot{color:#47734e;border-color:#b9d1b8}
+body.light .status-dot:before{background:#55945f}
+body.light .icon-btn{background:#f4f7f1;border-color:#dce5d9;color:#42634a}
+body.light .hero{
+ min-height:420px;border:1px solid #d7dfd0;border-radius:30px;
+ background:
+  radial-gradient(ellipse at 50% 100%,#dce7d8 0 28%,transparent 28.5%),
+  radial-gradient(circle at 15% 20%,#e8eddc,transparent 38%),
+  linear-gradient(115deg,#fff 0%,#f7f8f3 54%,#edf3e9 100%);
+ box-shadow:0 24px 65px #415b3c12,inset 0 1px #fff;
+}
+body.light .hero:before{
+ background:
+  repeating-linear-gradient(135deg,transparent 0 36px,#a7b99c12 37px 38px),
+  radial-gradient(ellipse at 82% 50%,#c8d9c222,transparent 36%);
+ opacity:.8;
+}
+body.light .hero-kicker{color:#507650}
+body.light .hero-kicker i{background:#6d9b62;box-shadow:0 0 12px #6d9b6244}
+body.light .hero h1{color:#263c2d}
+body.light .hero h1 em{color:#47764d;text-shadow:none}
+body.light .hero-copy>p{color:#69786a}
+body.light .hero-caption{color:#758576}
+body.light .hero-art{opacity:.95}
+body.light .art-ring{border-color:#b4c7a777}
+body.light .ring-two{border-color:#c4b07888}
+body.light .art-center{
+ background:radial-gradient(circle,#dce9d7,#eef3e9 68%);
+ border:1px solid #c9d6bd;color:#47734c;
+ box-shadow:0 0 60px #8ba9822b,inset 0 0 25px #fff;
+}
+body.light .art-star{color:#b39855}
+body.light .art-caption{color:#71866c}
+body.light .hero-index{color:#80917e}
+body.light .hero-index span{color:#b29b63}
+body.light .btn-primary{
+ background:linear-gradient(135deg,#376e49,#24583a);
+ border-color:#4c8058;color:#fff;
+ box-shadow:0 8px 22px #326a4430;
+}
+body.light .btn-secondary{background:#fff;color:#45634a;border-color:#d5dfd2}
+body.light .btn-secondary:hover{border-color:#7b9b75}
+body.light .metric,body.light .home-card,body.light .reader-main,
+body.light .audio-card,body.light .aside-tool,body.light .lesson-card,
+body.light .library-card,body.light .name-card,body.light .habit-card,
+body.light .tool-panel{
+ background:linear-gradient(145deg,#fff,#f9faf6);
+ border-color:#e1e7dc;color:#34483a;
+ box-shadow:0 10px 30px #344c3410;
+}
+body.light .metric strong{color:#2f5138}
+body.light .metric small,body.light .home-card p,
+body.light .page-heading p,body.light .library-card p,
+body.light .lesson-card p,body.light .habit-card p,
+body.light .tool-panel p{color:#78867a}
+body.light .metric-icon,body.light .eyebrow{color:#668854}
+body.light .metric-line,body.light .mini-progress>div,
+body.light .prayer-progress{background:#e7ece3}
+body.light .metric-line i,body.light .mini-progress>div i,
+body.light .prayer-progress i{background:linear-gradient(90deg,#5b8a58,#c4a866)}
+body.light .verse-card{
+ background:linear-gradient(145deg,#edf4e9,#e5efe2);
+ border-color:#d2dfcd;
+}
+body.light .verse-text{color:#344f38!important}
+body.light .verse-card small,body.light .hadith-card small{color:#758775}
+body.light .hadith-card p{color:#405843}
+body.light .mini-tag{color:#54764e;border-color:#c9d9c3}
+body.light .inline-action,body.light a{color:#39724a}
+body.light .page-heading h1{color:#2d4633}
+body.light .heading-seal{
+ background:linear-gradient(145deg,#edf4e9,#fff);
+ border-color:#d5dfcd;color:#52794d;
+ box-shadow:0 8px 22px #344c3410;
+}
+body.light .wird-banner,body.light .hadith-feature{
+ border-color:#d4dfce;
+ background:
+  radial-gradient(ellipse at 90% 0%,#d8e6d0,transparent 48%),
+  linear-gradient(130deg,#f4f7ef,#eaf1e7);
+}
+body.light .wird-banner h2,body.light .hadith-feature blockquote{color:#344e38}
+body.light .wird-banner p,body.light .hadith-meta{color:#718271}
+body.light .wird-dot,body.light .page-button{
+ background:#fff;border-color:#dce5d8;color:#607461;
+}
+body.light .wird-dot.done,body.light .page-button.done,
+body.light .page-button.active{background:#e2efdf;border-color:#88aa7e;color:#315e39}
+body.light .quran-text{
+ color:#283b2e;border-color:#d5dfcf;
+ background:radial-gradient(ellipse at 50% 0%,#e5efdf,transparent 55%),#fff;
+ box-shadow:inset 0 0 30px #7e9e7010;
+}
+body.light .reader-top{color:#718273}
+body.light .control-group input,body.light .control-group select,
+body.light .library-toolbar input,body.light .library-toolbar select,
+body.light .audio-card select,body.light .aside-tool select,
+body.light .names-tools input{
+ background:#fff;color:#34483a;border-color:#dce5d9;
+}
+body.light .search-results,body.light .tafsir-entry{
+ background:#fff;border-color:#e0e7dc;
+}
+body.light .search-result{border-color:#e5eae1}
+body.light .search-result p,body.light .tafsir-entry p{color:#405743}
+body.light .dhikr-main,body.light .adhkar-list,
+body.light .prayer-intro,body.light .lesson-detail{
+ background:#fff;border-color:#e0e7dc;color:#34483a;
+}
+body.light .dhikr-text{color:#34543a}
+body.light .counter-small{background:#edf4e9;border-color:#c8d9c2;color:#426b48}
+body.light .counter-big{background:linear-gradient(145deg,#477e50,#2e6841);color:#fff}
+body.light .prayer-item{background:#fff;border-color:#e0e7dc}
+body.light .prayer-item label,body.light .lesson-detail p,
+body.light .lesson-detail li,body.light .habit-card label{color:#506454}
+body.light .name-card strong{color:#3d7048}
+body.light .gentle-note{background:#eef5ea;color:#526b50;border-right-color:#5e8a58}
+body.light .source-note{color:#819082}
+body.light footer{border-color:#e1e7dc;color:#839084}
+body.light footer span:first-child{color:#47744b}
+body.light .toast{background:#fff;color:#34513a;border-color:#cbdcc7}
+body.light .art-center:after{
+ content:"";position:absolute;width:92px;height:72px;bottom:-28px;
+ border-radius:50% 50% 8px 8px;background:linear-gradient(90deg,#2d633d,#4d8551);
+ clip-path:polygon(0 100%,0 48%,10% 34%,22% 20%,38% 8%,50% 0,62% 8%,78% 20%,90% 34%,100% 48%,100% 100%);
+ opacity:.18;
+}
+body.light .art-center{position:relative}
+@media(max-width:800px){
+ body.light .sidebar{background:#fffffffa;box-shadow:0 8px 25px #3146320d}
+}
